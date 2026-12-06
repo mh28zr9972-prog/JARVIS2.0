@@ -1,0 +1,5 @@
+JARVIS DEMO GRATUITA — senza API, abbonamenti o server.
+Questa versione è statica e può essere pubblicata gratis su GitHub Pages.
+Include interfaccia, risposte dimostrative a regole, memoria locale, sintesi vocale del dispositivo e manifest PWA.
+Non include un modello AI avanzato, sincronizzazione memoria, Apple Home o automazioni native.
+Per pubblicarla: crea un repository GitHub pubblico chiamato jarvis, carica questi 4 file nella radice, poi Settings > Pages > Deploy from a branch > main > /(root) > Save. Attendi la pubblicazione e apri l'indirizzo HTTPS in Safari. Condividi > Aggiungi alla schermata Home.
